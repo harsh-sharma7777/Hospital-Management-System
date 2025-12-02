@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HMS - Login</title><link rel="stylesheet" href="css/style.css"></head>
+<body class="login-bg">
+  <div class="login-wrapper">
+    <div class="login-card card">
+      <h2 class="login-title">Hospital Management System</h2>
+      <form id="loginForm" class="login-form">
+        <label>Role
+          <select id="role"><option value="admin">Admin</option><option value="doctor">Doctor</option><option value="receptionist">Receptionist</option><option value="patient">Patient</option></select>
+        </label>
+        <label>Email <input id="email" type="email" required></label>
+        <label>Password <input id="password" type="password" required></label>
+        <div class="actions" style="flex-direction:column">
+          <button type="submit" class="btn primary full">Login</button>
+          <button type="button" id="demoFill" class="btn full">Demo Fill</button>
+        </div>
+        <p class="login-footer small">Don't have account? <a href="signup.html">Signup</a></p>
+      </form>
+    </div>
+  </div>
+
+<script type="module" src="js/main.js"></script>
+<script type="module" src="js/ui.js"></script>
+<script type="module" src="js/auth.js"></script>
+<script type="module" src="js/login-form.js"></script>
+</body></html>
